@@ -120,7 +120,7 @@ Open:
 
 ## 📌 Results
 
-- Random Forest achieved **~95% accuracy** in classification.
+- Achieved **~95% accuracy** in classification.
 - Regression models provided good estimates of disease progression severity.
 
 (Detailed results are available inside the notebooks.)
